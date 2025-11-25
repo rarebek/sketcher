@@ -1,0 +1,9 @@
+[project]
+name = "sketcher"
+version = "0.1.0"
+description = "convert images to sketch drawings"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python",
+]
